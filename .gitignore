@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Data: large and re-downloadable. Splits and our own DFT results are small and tracked.
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# DFT scratch: keep inputs, job scripts and parsed results, not wavefunctions or full outputs
+dft/runs/
+
+# Model checkpoints and run logs (tables and figures for the report are tracked)
+results/runs/
+results/checkpoints/
+
+# LaTeX build files
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
